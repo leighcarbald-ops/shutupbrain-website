@@ -1,5 +1,8 @@
 {
-  "version": "1.0.1",
+  "version": "1.0.0",
+  "versionCode": 1,
+  "ready": true,
+  "sha256": "3625ddac691c8b92c72793debf3844e933d31261a8e0fe3d93184d6c095870ea",
   "updateUrl": "https://shutupbrain.runyourai.pro/update/",
-  "message": "A newer version of Shut Up Brain is ready with improvements and fixes."
+  "message": "The website-hosted Android release is version 1.0.0. If you already have a newer version, keep your current installation."
 }
